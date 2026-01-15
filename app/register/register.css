@@ -1,0 +1,192 @@
+/* ====== الأساسيات ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* ====== الحاوية الرئيسية ====== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: auto;
+}
+
+.form-container {
+  width: 90%;
+  height: 600px;
+  max-width: 950px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  ;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* ====== الصورة واللوجو ====== */
+.left-image {
+  position: relative;
+  flex: 1;
+  text-align: center;
+}
+
+.left-image img {
+  
+  height: auto;
+  border-radius: 16px;
+  opacity: 0.9;
+  transition: 0.4s;
+}
+
+.left-image img:hover {
+  transform: scale(1.02);
+  opacity: 1;
+}
+
+.smart_home {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 20px;
+}
+
+/* ====== الجزء الأيمن للفورم ====== */
+.right-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.title h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #e2e8f0;
+}
+
+.title p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* ====== الحقول ====== */
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.inputs input {
+  padding: 12px 15px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.inputs input:focus {
+  border-color: #38bdf8;
+  background: #0f172a;
+}
+
+/* ====== الشروط ====== */
+.condation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0.8rem 0;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+.condation input[type="checkbox"] {
+  accent-color: #38bdf8;
+}
+
+/* ====== الزر ====== */
+button {
+  background: #133773;
+  border: none;
+  color: #0f172a;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* ====== النص السفلي ====== */
+.right-form p {
+  font-size: 0.9rem;
+  margin-top: 0.8rem;
+}
+
+.right-form a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.right-form a:hover {
+  text-decoration: underline;
+}
+
+/* ====== موبايل ====== */
+@media (max-width: 900px) {
+  .left-image{
+    display: none;
+  }
+  .content {
+    flex-direction: column;
+  }
+  .left-image {
+    width: 100%;
+  }
+  .right-form {
+    width: 100%;
+    height: auto;
+  }
+  .condation{
+    margin-bottom: 3px;
+  }
+  button{
+    margin-bottom: 3px;
+  }
+}

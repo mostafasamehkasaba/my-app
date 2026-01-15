@@ -1,0 +1,117 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.login_container{
+  width: 100%;
+  height: 100vh;
+  background: #092555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login_container .form-login{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  height: 70%;
+  margin: auto;
+  background: #133773;
+  border-radius: 25px;
+}
+.login_container .form-login .title{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.login_container .form-login h2{
+  
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 15px;
+}
+
+.inputs input {
+  width: 50%;
+  height: 50px;
+  padding: 10px 15px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.inputs input:focus {
+  border-color: #38bdf8;
+  background: #0f172a;
+}
+.inputs input::placeholder {
+  color: #F7FEFF;
+}
+.section-four{
+  width: 50%;
+  margin-top: 20px;
+  display: flex;  
+  justify-content: space-between;
+  align-items: center;
+}
+.section-four .remember_me{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #F7FEFF;
+  font-size: 1rem;
+}
+button {
+  width: 50%;
+  background: #274986;
+  border: none;
+  color: #0f172a;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 15px 0;
+}
+
+button:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+@media (max-width:900px) {
+  .login_container .form-login{
+    width: 90%;
+  }
+  .inputs input {
+    width: 100%;
+  }
+  button {
+    width: 100%;
+  }
+  .section-four{
+    width: 100%;
+  }
+  .remember_me{
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  .forgot_password{
+    font-size: 0.9rem;
+  }
+}
